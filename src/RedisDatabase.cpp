@@ -7,6 +7,7 @@
 #include <iterator>
 #include <unordered_set>
 
+// 单例模式
 RedisDatabase &RedisDatabase::getInstance()
 {
     static RedisDatabase instance;

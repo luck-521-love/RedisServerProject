@@ -3,7 +3,7 @@
 set -u
 
 PORT=6378
-ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 SERVER="$ROOT/my_redis_server"
 WORK=/tmp/redis-test-run
 

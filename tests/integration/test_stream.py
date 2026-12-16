@@ -8,7 +8,7 @@ import tempfile
 import time
 
 PORT = 6378
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 BIN = os.path.join(ROOT, "my_redis_server")
 
 PASS = 0

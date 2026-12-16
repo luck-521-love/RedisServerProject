@@ -1,5 +1,4 @@
 CXX = g++
-CXXFLAGS = -std=c++17 -Wall -pthread -MMD -MP -O2
 CXXFLAGS = -std=c++20 -Wall -pthread -MMD -MP -O2 -Iinclude
 SRC_DIR = src
 BUILD_DIR = build
